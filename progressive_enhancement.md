@@ -4,23 +4,21 @@ Progressive Enhancement is een manier van ontwikkelen om een gebruiker van een w
 
 De eerste laag bestaat uit HTML, dit is de laag waar je alle inhoud plaatst van de website. Bijvoorbeeld als je een taart hebt, heb je verschillende fases van een taart. Het eerste waarmee je begint is de deeg of het beslag. 
 
-![Code](images/codecode.jpg)
-
-![HTML](images/html.png)
+![HTML](images/html.PNG)
 
 ![HTML](images/html2.PNG)
 
 De tweede van de taart is het glazuur, oftewel de opmaak. CSS zorgt ervoor dat alle HTML-elementen in een mooie structuur kunnen staan en de inhoud een mooiere uitstraling kunnen krijgen. Denk aan Flexbox en Grid. Lang niet alle browsers ondersteunen deze functies.
 
-![CSS, het glazuur van de taart](images/css.png)
+![CSS](images/css.PNG)
         
-![CSS, de code](images/css2.png)
+![CSS](images/css2.PNG)
 
 De derde laag betreft Javascript, deze gaat over de functies van de website. Een voorbeeld hiervan is het aan en uit kunnen zetten van de darkmode. Dus als je wel of geen kaarsjes of slagroom wil op de taart. 
 
-![Javascript, de toppings van de taart](images/js.png)
+![Javascript](images/js.PNG)
 
-![Javascript, de code](images/js2.png)
+![Javascript](images/js2.PNG)
 
 
 Natuurlijk kan je ook mediaqueries gebruiken als extraatjes in je HTML. Belangrijk is dat je HTML code semantisch correct geschreven is, dit zowel voor de toegankelijkheid (screenreaders) en search engines (vindbaarheid). 
