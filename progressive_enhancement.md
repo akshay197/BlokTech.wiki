@@ -6,9 +6,9 @@ De eerste laag bestaat uit HTML, dit is de laag waar je alle inhoud plaatst van 
 
 ![Code](images/codecode.jpg)
 
-![HTML, het beslag van de taart](images/html.png)
+![HTML](images/html.png)
 
-![HTML, de code](images/html2.png)
+![HTML](images/html2.PNG)
 
 De tweede van de taart is het glazuur, oftewel de opmaak. CSS zorgt ervoor dat alle HTML-elementen in een mooie structuur kunnen staan en de inhoud een mooiere uitstraling kunnen krijgen. Denk aan Flexbox en Grid. Lang niet alle browsers ondersteunen deze functies.
 
