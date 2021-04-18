@@ -4,7 +4,7 @@ Progressive Enhancement is een manier van ontwikkelen om een gebruiker van een w
 
 De eerste laag bestaat uit HTML, dit is de laag waar je alle inhoud plaatst van de website. Bijvoorbeeld als je een taart hebt, heb je verschillende fases van een taart. Het eerste waarmee je begint is de deeg of het beslag. 
 
-![HTML, het beslag van de taart](images/html.png)
+![](images/html.png)
 
 ![HTML, de code](images/html2.png)
 
