@@ -1,5 +1,4 @@
 # Concept
-Om het concept uit te denken, heb ik een woordweb gemaakt om verschillende aspecten uit te schrijven. Matchen kan op verschillende manieren en heel veel persoonlijke zaken kunnen een rol spelen bij elkaar leren kennen. Wat opviel is dat de term "Verveling" bij heel veel subonderwerpem terugkwam. Dus zo ben ik op het idee gekomen om een applicatie te maken die tegen de verveling van gebruikers tegen gaat.
+Om het concept verder uit te denken, ben ik na aanleiding van feedback op het idee gekomen om voor COD Mobile te kiezen. De game is een mobiele versie van de populaire console reeks voor de PS en de Xbox. Met een record aantal downloads van meer dan 300 miljoen downloads in één jaar is deze game ontwikkelaar wel mijn favoriet. Dus waarom dan ook geen matching applicatie ervoor bedenken?
 
 ![HTML](images/woordweb.PNG)
-
