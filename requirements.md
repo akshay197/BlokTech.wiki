@@ -2,6 +2,8 @@
 Must Have's
 
 - De gebruiker moet een account kunnen aanmaken.
+- De gebruiker moet kunnen liken/disliken van profielen.
+- De gebruiker moet kunnen filteren op Multiplayer of Battle Royale spelers.
 - De gebruiker moet kunnen chatten met anderen.
 - De gebruiker moet het profiel van anderen kunnen zien.
 - De gebruiker moet andere gebruikers kunnen vinden om basis van locatievoorzieningen.
