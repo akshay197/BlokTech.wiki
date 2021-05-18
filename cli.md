@@ -6,7 +6,7 @@ Dit is mijn terminal in Visual Studio Code:
 ![bash](images/bash.PNG)
 
 Een screenshot die enorm geholpen heeft tijdens deze blok: :)
-![shortcuts](images/shortcut.PNG)
+![shortcuts](images/shortcuts.png)
 
 
 
