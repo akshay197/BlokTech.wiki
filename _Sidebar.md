@@ -25,7 +25,12 @@
 * [Resources](https://github.com/akshay197/BlokTech/wiki/resources)
 
 ## Frontend Development
-* [Progressive Enhancement](https://github.com/akshay197/BlokTech/wiki/progressive_enhancement)
-* [Codeplan](https://github.com/akshay197/BlokTech/wiki/Codeplan)
+* [Progressive enhancement](https://github.com/akshay197/BlokTech/wiki/progressive_enhancement)
+* [Codeplan](https://github.com/akshay197/BlokTech/wiki/codeplan)
+* [Scope](https://github.com/akshay197/BlokTech/wiki/scope)
+* [Context](https://github.com/akshay197/BlokTech/wiki/context)
+* [Closure](https://github.com/akshay197/BlokTech/wiki/closure)
+* [Hoisting](https://github.com/akshay197/BlokTech/wiki/hoisting)
+
 
 
