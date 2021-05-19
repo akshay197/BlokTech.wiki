@@ -8,6 +8,8 @@ De eerste laag bestaat uit HTML, dit is de laag waar je alle inhoud plaatst van 
 
 ![HTML](images/html2.PNG)
 
+Mijn code:
+
 ![htmlscr](images/htmlscr.PNG)
 
 
@@ -17,6 +19,8 @@ De tweede van de taart is het glazuur, oftewel de opmaak. CSS zorgt ervoor dat a
         
 ![CSS](images/css2.PNG)
 
+Mijn code:
+
 ![cssscr](images/cssscr.PNG)
 
 
@@ -25,6 +29,8 @@ De derde laag betreft Javascript, deze gaat over de functies van de website. Een
 ![Javascript](images/js.PNG)
 
 ![Javascript](images/js2.PNG)
+
+Mijn code:
 
 ![jsscr](images/jsscr.PNG)
 
