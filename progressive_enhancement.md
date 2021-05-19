@@ -38,6 +38,8 @@ Mijn code:
 
 Natuurlijk kan je ook mediaqueries gebruiken als extraatjes in je HTML. Belangrijk is dat je HTML code semantisch correct geschreven is, dit zowel voor de toegankelijkheid (screenreaders) en search engines (vindbaarheid). 
 
+## Bronnen
+
 Dwyer, S. (2009, 22 april). [Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine]. (https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
 
 Tse, T. (2017, 15 februari). [What is Progressive Enhancement and Why Should You Care? Shopify]. (https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care)
