@@ -8,17 +8,26 @@ De eerste laag bestaat uit HTML, dit is de laag waar je alle inhoud plaatst van 
 
 ![HTML](images/html2.PNG)
 
+![htmlscr](images/htmlscr.PNG)
+
+
 De tweede van de taart is het glazuur, oftewel de opmaak. CSS zorgt ervoor dat alle HTML-elementen in een mooie structuur kunnen staan en de inhoud een mooiere uitstraling kunnen krijgen. Denk aan Flexbox en Grid. Lang niet alle browsers ondersteunen deze functies.
 
 ![CSS](images/css.PNG)
         
 ![CSS](images/css2.PNG)
 
+![cssscr](images/cssscr.PNG)
+
+
 De derde laag betreft Javascript, deze gaat over de functies van de website. Een voorbeeld hiervan is het aan en uit kunnen zetten van de darkmode. Dus als je wel of geen kaarsjes of slagroom wil op de taart. 
 
 ![Javascript](images/js.PNG)
 
 ![Javascript](images/js2.PNG)
+
+![jsscr](images/jsscr.PNG)
+
 
 
 Natuurlijk kan je ook mediaqueries gebruiken als extraatjes in je HTML. Belangrijk is dat je HTML code semantisch correct geschreven is, dit zowel voor de toegankelijkheid (screenreaders) en search engines (vindbaarheid). 
