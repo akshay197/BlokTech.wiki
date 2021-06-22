@@ -1,25 +1,68 @@
-## Hoisting
+# Hoisting
 
-Hoisting is dat Javascript declaraties in je code virtueel naar boven verplaatst zodat deze uigevoerd kunnen worden. Hierbij dus volgorde heel belangrijk om errors te voorkomen in je functionaliteiten. Bijvoorbeeld je hebt een variabele x, je laat het uitlezen door middel van console.log om de waarde te krijgen. De x is nog steeds abstract waardoor je de error 'undefined' krijgt. 
+> In JavaScript, variable and function names can be used before declaring it. The JavaScript compiler moves all the declarations of variables and functions at the top so that there will not be any error. This is called hoisting. 
 
-Als je de x een waarde geeft van 5, heb je een concrete waarde die je kan terugvragen:
+_[— Tutorialsteacher, 2021](https://www.tutorialsteacher.com/javascript/javascript-hoisting)_.
 
-![var](images/var.PNG)
+## Declaratie
+Een voorbeeld hiervan is dat we variabelen kunnen gebruiken voordat we ze declareren.
 
-Maar als je de 'x = 5' na de console.log doet, krijg je een error omdat de concrete waarde na het uitlezen komt:
+```Javascript
+x = 1;
 
-![varx](images/varx.PNG)
+console.log(x); // returns 1
 
-## Function Hoisting
-Functies worden ook gehoist, dat betekent dat Javascript ook hierin de declaraties eerst virtueel naar boven verplaatst voor het lezen van je code:
+var x;
+```
 
-![hoisting](images/hoisting.PNG)
+De Javascript compiler zal de declaratie van de variabel naar boven sturen:
+
+```Javascript
+var x;
+
+x = 1;
+
+console.log(x); // returns 1
+```
+
+Hoisting werkt alleen bij het declareren van een variabel. Wanneer we gelijk een waarde meegeven, dan zal de compiler een undefined geven aan de variabel.
+
+```Javascript
+var x = 1;
+
+console.log(`${x} + ${y}` = ${x + y}); // returns '1 + undefined = NaN'
+
+var y = 2;
+```
+
+## Const, let en var
+Er zijn ook verschillen tussen hoe we variabelen kunnen declareren en initialiseren als we verschillende keywords gebruiken. 
+
+| Keyword: | How to use                                                                                                    |
+|----------|---------------------------------------------------------------------------------------------------------------|
+| Const    | Bij const moet je gelijk een waarde meegeven aan een variabel. Het kan niet leeg zijn.                        |
+| Let      | Bij let moet de variabel gedeclareerd worden voordat de waarde meegegeven kan worden.                         |
+| Var      | Bij var kunnen we de waarde voor de declaratie meegeven, maar ook alle bovenstaande methodes zijn toegestaan. |
+
+### Const
+Bij const moet je gelijk een waarde meegeven aan een variabel. Het kan niet leeg zijn.
+
+```Javascript
+const x = 1;
+
+console.log(x) // returns 1
+```
+
+### Let
+Bij let moet de variabel gedeclareerd worden voordat de waarde meegegeven kan worden.
+```Javascript
+let x;
+
+x = 1
+
+console.log(x) // returns 1
+```
+
 
 ## Bronnen
-JavaScript Hoisting Explained By Examples. (2020, 30 april). JavaScript Tutorial. https://www.javascripttutorial.net/javascript-hoisting/
-
-Imran, A. (2020, 2 september). Understanding Hoisting in JavaScript - The Startup. Medium. https://medium.com/swlh/understanding-hoisting-in-javascript-b82c3fde978d
-
-
-
- 
+Hoisting. (z.d.). Tutorialsteacher. Geraadpleegd op 22 juni 2021, van https://www.tutorialsteacher.com/javascript/javascript-hoisting
