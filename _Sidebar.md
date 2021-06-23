@@ -12,11 +12,12 @@
 * [Coding standards](https://github.com/akshay197/BlokTech/wiki/standards)
 * [Linters](https://github.com/akshay197/BlokTech/wiki/linters)
 * [Deployment](https://github.com/akshay197/BlokTech/wiki/deployment)
+
 ## Server-side
 * [Templating engine](https://github.com/akshay197/BlokTech/wiki/templating)
 * [Database structure](https://github.com/akshay197/BlokTech/wiki/database)
+
 ## Client-side
-* [JavaScript concepts](https://github.com/akshay197/BlokTech/wiki/javascript)
 * [Component](https://github.com/akshay197/BlokTech/wiki/component)
 
 ## Meta 
