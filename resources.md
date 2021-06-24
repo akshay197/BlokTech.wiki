@@ -24,3 +24,8 @@ Tse, T. (2017, 15 februari). [What is Progressive Enhancement and Why Should You
 Senaratne, R. (2020, 18 mei). Everything You Need to Know About JavaScript Scope - Frontend Weekly. Medium. https://medium.com/front-end-weekly/get-familiar-with-javascript-scope-c62f76348b82
 
 Atuonwu, S. C. (2021, 28 april). Var, Let, and Const – What's the Difference? FreeCodeCamp.Org. https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/
+
+
+Using template engines with Express. (2012, 1 maart). Using-Template-Engines. https://expressjs.com/en/guide/using-template-engines.html
+
+Tate, D. (2018, 13 maart). JavaScript Templating: What is Templating? - Darlene Tate. Medium. https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b
